@@ -1,0 +1,68 @@
+
+* {
+    font-family: "MS PMincho";
+    color: #939393;
+}
+
+body {
+	text-align: center;
+	margin: 0;
+	background-color: #262626;
+    background-image: url("/bg.webp");
+}
+
+.content {
+    max-width: 900px;
+    margin: auto;
+}
+
+.content h3 {
+    margin: 0 0 0.5rem;
+    padding-bottom: 1rem;
+    text-decoration-color: #666;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(5, 0.2fr);
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+}
+
+.project img {
+    height: 150px;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.members {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem 2.5rem;
+}
+
+a:hover {
+    color: #fff;
+}
+
+.subtitle {
+    color: #666;
+}
+
+@media (max-width: 991px) {
+    .projects {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .members {
+        flex-direction: column;
+        align-items: center;
+    }
+
+        .project img {
+        width: 50%;
+        height: auto;
+    }
+}
