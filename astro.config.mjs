@@ -3,6 +3,5 @@ import { defineConfig } from 'astro/config';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://schnell-online.github.io',
-  base: '/sineweather-website',
+  site: 'https://sineweather.com',
 })
